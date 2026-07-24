@@ -2,7 +2,12 @@
   <img src="public/preview.png" alt="Portfolio Preview">
 </p>
 
-<h1 align="center">Ricardo Martins - Portfolio</h1>
+<h1 align="center">Ricardo Martins Portfolio</h1>
+<p align="center">
+  <a href="https://ricardo-martins07.com">
+    <strong>View Live Website</strong>
+  </a>
+</p>
 
 <p align="center">
 Modern software engineering portfolio developed with React, focused on performance, accessibility, SEO and production-ready deployment.
@@ -20,30 +25,23 @@ Modern software engineering portfolio developed with React, focused on performan
 
 </p>
 
----
-
-## Live Demo
-
-**Website**
-
-**https://ricardo-martins07.com**
 
 ---
 
 ## Overview
 
-This portfolio was built to showcase my projects, technical skills and professional experience while applying modern frontend development practices.
+This portfolio was built to showcase my projects, technical skills, and professional experience while applying modern frontend development practices.
 
-The application focuses on delivering a clean user experience, responsive design, accessibility, excellent performance and production-ready deployment.
+The application focuses on delivering a clean user experience, responsive design, accessibility, excellent performance, and production-ready deployment.
 
-Beyond presenting my work, this project also demonstrates best practices in SEO, performance optimization and cloud deployment.
+Beyond showcasing my work, this project demonstrates modern frontend development practices, production-ready deployment and SEO optimization.
 
 ---
 
 ## Features
 
-- Responsive layout for desktop, tablet and mobile
-- Professional landing page
+- Responsive layout for desktop, tablet, and mobile
+- Modern landing page
 - Interactive technology categories
 - Featured projects section
 - Professional experience timeline
@@ -189,7 +187,7 @@ git clone https://github.com/RicardoMartins07/ricardo-martins07.git
 Navigate to the project
 
 ```bash
-cd portfolio
+cd ricardo-martins07
 ```
 
 Install dependencies
@@ -247,17 +245,9 @@ Possible future enhancements include:
 
 Software Engineer
 
-Website
-
-https://ricardo-martins07.com
-
-GitHub
-
-https://github.com/RicardoMartins07
-
-LinkedIn
-
-https://www.linkedin.com/in/ricardomartins07/
+- Website: https://ricardo-martins07.com
+- GitHub: https://github.com/RicardoMartins07
+- LinkedIn: https://www.linkedin.com/in/ricardomartins07/
 
 ---
 
