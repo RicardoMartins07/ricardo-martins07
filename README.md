@@ -1,70 +1,266 @@
-# Getting Started with Create React App
+<p align="center">
+  <img src="public/preview.png" alt="Portfolio Preview">
+</p>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<h1 align="center">Ricardo Martins - Portfolio</h1>
 
-## Available Scripts
+<p align="center">
+Modern software engineering portfolio developed with React, focused on performance, accessibility, SEO and production-ready deployment.
+</p>
 
-In the project directory, you can run:
+<p align="center">
 
-### `npm start`
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-F7DF1E?logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3)
+![AWS](https://img.shields.io/badge/AWS-Deployed-FF9900?logo=amazonaws)
+![Responsive](https://img.shields.io/badge/Responsive-Yes-success)
+![SEO](https://img.shields.io/badge/SEO-Optimized-success)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-100%2F100%2F100%2F100-brightgreen)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+</p>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Live Demo
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**Website**
 
-### `npm run build`
+**https://ricardo-martins07.com**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Overview
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+This portfolio was built to showcase my projects, technical skills and professional experience while applying modern frontend development practices.
 
-### `npm run eject`
+The application focuses on delivering a clean user experience, responsive design, accessibility, excellent performance and production-ready deployment.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Beyond presenting my work, this project also demonstrates best practices in SEO, performance optimization and cloud deployment.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Features
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Responsive layout for desktop, tablet and mobile
+- Professional landing page
+- Interactive technology categories
+- Featured projects section
+- Professional experience timeline
+- Contact section
+- Smooth scrolling navigation
+- Optimized performance
+- Accessibility best practices
+- SEO optimized
+- Open Graph integration
+- Twitter Cards
+- Google Analytics integration
+- Google Search Console verification
+- Schema.org structured data
+- robots.txt
+- sitemap.xml
+- Web Manifest
+- Canonical URLs
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Tech Stack
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Frontend
 
-### Code Splitting
+- React
+- JavaScript (ES2024)
+- CSS3
+- HTML5
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Infrastructure
 
-### Analyzing the Bundle Size
+- Amazon S3
+- Amazon CloudFront
+- Amazon Route 53
+- AWS Certificate Manager
+- HTTPS
+- Custom Domain
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### SEO & Monitoring
 
-### Making a Progressive Web App
+- Google Analytics
+- Google Search Console
+- Open Graph
+- Twitter Cards
+- Schema.org
+- robots.txt
+- sitemap.xml
+- Web Manifest
+- Canonical URLs
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```text
+src
+│
+├── assets
+│
+├── components
+│   ├── Hero
+│   ├── Stats
+│   ├── Technologies
+│   ├── Projects
+│   ├── Experience
+│   ├── Contact
+│   └── Footer
+│
+├── data
+│
+├── App.jsx
+│
+└── index.js
+```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Performance
 
-### `npm run build` fails to minify
+The application has been optimized to provide an excellent user experience across desktop and mobile devices.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Lighthouse Results
+
+| Category       | Score |
+| -------------- | ----: |
+| Performance    |    96 |
+| Accessibility  |   100 |
+| Best Practices |   100 |
+| SEO            |   100 |
+
+---
+
+## SEO
+
+The portfolio follows modern SEO best practices.
+
+Implemented optimizations include:
+
+- Metadata optimization
+- Canonical URLs
+- Open Graph
+- Twitter Cards
+- Schema.org (JSON-LD)
+- robots.txt
+- sitemap.xml
+- Web Manifest
+- Google Search Console verification
+- Google Analytics
+
+---
+
+## Responsive Design
+
+The application has been tested across multiple screen sizes.
+
+- Mobile
+- Tablet
+- Laptop
+- Desktop
+
+---
+
+## Screenshots
+
+### Desktop
+
+> Add desktop screenshot
+
+### Mobile
+
+> Add mobile screenshot
+
+---
+
+## Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/RicardoMartins07/ricardo-martins07.git
+```
+
+Navigate to the project
+
+```bash
+cd portfolio
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm start
+```
+
+Create a production build
+
+```bash
+npm run build
+```
+
+---
+
+## Deployment
+
+The portfolio is deployed using AWS cloud services.
+
+Deployment includes:
+
+- Amazon S3 for static hosting
+- Amazon CloudFront CDN
+- Amazon Route 53 DNS
+- AWS Certificate Manager SSL
+- HTTPS
+- Custom domain configuration
+
+---
+
+## Future Improvements
+
+Possible future enhancements include:
+
+- Blog section
+- Project search and filtering
+- Multi-language support
+- CMS integration
+- Framer Motion animations
+- Dark / Light theme
+- Automated CI/CD pipeline
+
+---
+
+## Author
+
+**Ricardo Martins**
+
+Software Engineer
+
+Website
+
+https://ricardo-martins07.com
+
+GitHub
+
+https://github.com/RicardoMartins07
+
+LinkedIn
+
+https://www.linkedin.com/in/ricardomartins07/
+
+---
+
+## License
+
+This project is licensed under the MIT License.
